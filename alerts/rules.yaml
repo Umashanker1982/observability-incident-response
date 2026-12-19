@@ -1,0 +1,30 @@
+# Alert rules evaluated over a sliding window of recent requests (alerts/check.py).
+window_minutes: 15
+rules:
+  - name: error_rate_spike
+    metric: error_rate
+    op: ">"
+    threshold: 0.10
+    severity: page
+    runbook: docs/runbook.md#a1-error-rate-spike
+  - name: latency_p95_breach
+    metric: latency_p95_ms
+    op: ">"
+    threshold: 10000
+    severity: page
+    runbook: docs/runbook.md#a2-latency-p95-breach
+  - name: cost_per_request_high
+    metric: cost_per_request
+    op: ">"
+    threshold: 0.002
+    severity: ticket
+    runbook: docs/runbook.md#a3-cost-threshold
+  - name: policy_denials_dropped_to_zero
+    # Regression detector: in normal traffic ~1/3 of refund requests are denied by policy.
+    # Zero denials over >= 6 policy decisions means the policy gate may have regressed (false approvals).
+    metric: policy_denial_rate
+    op: "<"
+    threshold: 0.05
+    min_samples: 6
+    severity: page
+    runbook: docs/runbook.md#a4-policy-regression-false-approvals

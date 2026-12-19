@@ -1,0 +1,6 @@
+🔴 FIRING error_rate_spike                 error_rate=0.2778 (threshold > 0.1)
+🔴 FIRING latency_p95_breach               latency_p95_ms=1.306e+04 (threshold > 10000)
+🟢 ok     cost_per_request_high            cost_per_request=0.0002483 (threshold > 0.002)
+🟢 ok     policy_denials_dropped_to_zero   policy_denial_rate=0.4444 (threshold < 0.05)
+
+window requests=18  firing=2

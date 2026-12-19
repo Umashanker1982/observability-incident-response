@@ -1,0 +1,6 @@
+🟢 ok     error_rate_spike                 error_rate=0 (threshold > 0.1)
+🟢 ok     latency_p95_breach               latency_p95_ms=4813 (threshold > 10000)
+🟢 ok     cost_per_request_high            cost_per_request=0.0003024 (threshold > 0.002)
+🟢 ok     policy_denials_dropped_to_zero   policy_denial_rate=0.5 (threshold < 0.05)
+
+window requests=12  firing=0

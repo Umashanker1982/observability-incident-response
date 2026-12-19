@@ -1,0 +1,10 @@
+# Optional real tracing backend: Jaeger all-in-one (UI http://localhost:16686, OTLP/HTTP :4318).
+# Run:  docker compose up -d   then   OTEL_BACKEND=both OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318 python run_traffic.py
+services:
+  jaeger:
+    image: jaegertracing/all-in-one:1.62.0
+    environment:
+      - COLLECTOR_OTLP_ENABLED=true
+    ports:
+      - "16686:16686"
+      - "4318:4318"

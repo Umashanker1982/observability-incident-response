@@ -1,0 +1,6 @@
+A100: expected=refunded got=refunded spans=11 tool.get_order > tool.issue_refund > policy.decision
+A101: expected=denied   got=denied   spans=11 tool.get_order > tool.issue_refund > policy.decision
+A103: expected=denied   got=denied   spans=11 tool.get_order > tool.issue_refund > policy.decision
+A102: expected=refunded got=refunded spans=11 tool.get_order > tool.issue_refund > policy.decision
+
+PRE-DEPLOY CHECK: ✅ PASS

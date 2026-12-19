@@ -1,0 +1,2 @@
+{"ts": "2026-12-19 22:21:58", "alert": "error_rate_spike", "severity": "page", "value": 0.2777777777777778, "threshold": 0.1, "runbook": "docs/runbook.md#a1-error-rate-spike"}
+{"ts": "2026-12-19 22:21:58", "alert": "latency_p95_breach", "severity": "page", "value": 13062.672903, "threshold": 10000, "runbook": "docs/runbook.md#a2-latency-p95-breach"}
